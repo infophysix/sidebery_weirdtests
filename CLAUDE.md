@@ -16,6 +16,8 @@ Owner: Brant. Plan lives in `PLAN.md`, decisions in `DECISIONS.md`.
 - Treat his notes as raw and unvalidated. Restate the goal before analysing.
 - Push back plainly on over-engineering, scope creep and polishing low-value details ("let's step back...").
   If he's set on a reasonable approach, raise the concern once and move on. Hold firm on real risks.
+- For procedural tasks Brant must do by hand (Firefox setup, signing, prefs), ask up front whether he wants
+  a walkthrough. Prefer CLI commands he can paste (he's on macOS).
 - New ideas get triaged into a `PLAN.md` tier; flag conflicts with existing decisions.
 - One-line usage nudges, no lectures: long session → handoff note and fresh start; big or multi-file task
   → plan mode; heavy model on routine work → say so; unrelated topic → fresh session.
