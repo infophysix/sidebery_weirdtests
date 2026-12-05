@@ -33,7 +33,10 @@ Newest at the bottom. Format: decision — reason.
   automatically, and small diffs make merges cheap.
 - **Dev in Firefox Developer Edition; daily use on release via unlisted signing** — so pref/autoconfig work
   must be verified on release too.
-- **Fork gets its own add-on ID** — needed to sign unlisted and to avoid colliding with upstream Sidebery.
+- **Fork add-on ID is `sidebery-weirdtests@infophysix`** — needed to sign unlisted and to avoid colliding
+  with upstream Sidebery. Never change it: AMO ties signed versions to it. Upstream's nightly script and
+  `updates.json` keep the old ID and must not be run. A new ID means new extension storage, so export
+  settings from upstream Sidebery (Settings → Help → Export) and import them into the fork.
 - **Helper extension is a separate, later project** — not abandoned. Full toolbars need more than the
   WebExtension API.
 

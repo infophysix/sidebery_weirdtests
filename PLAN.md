@@ -8,9 +8,10 @@ Checkpoints are go/no-go points: stop and rethink if one fails.
 before building on them.
 
 ## Now
-- [ ] **0. Fork identity** (light). Own gecko `id` in `src/manifest.json`, drop upstream `update_url`/nightly
-  workflow use, confirm `npm run dev` + `dev.run` work against Firefox Developer Edition, and that an
-  unlisted-signed build installs on release.
+- [ ] **0. Fork identity** (light).
+  - [x] Own gecko `id` (`sidebery-weirdtests@infophysix`) in `src/manifest.json` + settings-page debugger link.
+  - [ ] Confirm `npm run dev` + `dev.run` work against Firefox Developer Edition.
+  - [ ] Sign unlisted on AMO, install on release, import settings exported from upstream Sidebery.
 - [ ] **1. SPIKE: keyboard focus** (heavy, gate). Goal: opening Sidebery puts keyboard focus in it without a
   click, and switching tabs doesn't take focus away.
   - "Losing focus" = Firefox moving keyboard focus out of Sidebery when Brant didn't ask. Leaving on
