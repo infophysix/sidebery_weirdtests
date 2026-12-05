@@ -27,22 +27,21 @@ Pass if:
 ## B. Sign unlisted
 
 1. Get API credentials: https://addons.mozilla.org/developers/addon/api/key/ (JWT issuer + JWT secret).
-2. Bump the 4th version part in `src/manifest.json` (`5.7.0.1` → `5.7.0.2` …). AMO refuses a version it has
-   already signed. Leave `package.json` alone.
-3. Put the keys in the shell only. Never commit them. A leading space keeps them out of zsh history if
+2. Put the keys in the shell only. Never commit them. A leading space keeps them out of zsh history if
    `HIST_IGNORE_SPACE` is set.
 
 ```bash
  export WEB_EXT_API_KEY='user:…' WEB_EXT_API_SECRET='…'
 ```
 
-```bash
-npm run build
-```
+3. Bump, build and sign in one go. This raises the 4th version part in `src/manifest.json`
+   (`5.7.0.1` → `5.7.0.2` …) because AMO refuses a version it has already signed:
 
 ```bash
-npx web-ext sign --channel unlisted --source-dir ./addon -a ./dist/ -i __tests__
+npm run sign
 ```
+
+4. Commit the bump. The script prints the exact command.
 
 The signed `.xpi` lands in `dist/`.
 

@@ -17,6 +17,7 @@
     "build.scripts": "node build/vite.ts",
     "build.ext": "web-ext build --source-dir ./addon -a dist/ -i __tests__",
     "build.run": "node build/webext.run.js",
+    "sign": "node build/fork-sign.js",
     "build": "node build/all.vite.js",
     "clear.npm": "rm -rf node_modules package-lock.json",
     "clear": "rm -rf addon",

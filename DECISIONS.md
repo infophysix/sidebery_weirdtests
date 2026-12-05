@@ -44,7 +44,8 @@ Newest at the bottom. Format: decision — reason.
 - **Fork versions add a 4th part to upstream's (`5.7.0.N`), in `src/manifest.json` only** — AMO needs a new
   version per signed upload; an upstream merge to 5.8.0 still sorts higher, then 5.8.0.1. `package.json`
   stays 3-part (npm semver rejects 4 parts).
-- **Sign with plain `web-ext sign --channel unlisted`, never `build/addon.js` nightly mode** — nightly mode
+- **Sign with `npm run sign` (`build/fork-sign.js`: bump 4th part, build, `web-ext sign --channel unlisted`), never
+  `build/addon.js` nightly mode** — no hand-edited versions; nightly mode
   rewrites the version and belongs to upstream's update flow. Steps in `docs/fork-release.md`.
 - **No `update_url`; updates are installed by hand** — fine for one user. Self-hosted `updates.json` can come
   later if it gets annoying.
