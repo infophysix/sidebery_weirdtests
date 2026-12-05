@@ -40,6 +40,15 @@ Newest at the bottom. Format: decision — reason.
 - **Helper extension is a separate, later project** — not abandoned. Full toolbars need more than the
   WebExtension API.
 
+## Fork identity (2026-12-05)
+- **Fork versions add a 4th part to upstream's (`5.7.0.N`), in `src/manifest.json` only** — AMO needs a new
+  version per signed upload; an upstream merge to 5.8.0 still sorts higher, then 5.8.0.1. `package.json`
+  stays 3-part (npm semver rejects 4 parts).
+- **Sign with plain `web-ext sign --channel unlisted`, never `build/addon.js` nightly mode** — nightly mode
+  rewrites the version and belongs to upstream's update flow. Steps in `docs/fork-release.md`.
+- **No `update_url`; updates are installed by hand** — fine for one user. Self-hosted `updates.json` can come
+  later if it gets annoying.
+
 ## Open
 - Long-hold detection for the new-tab key (Ideas).
 - How `:w` bookmarks get reopened.
